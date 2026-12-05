@@ -13,7 +13,12 @@ export default defineConfig({
   site: "https://orangishcat.dev",
   integrations: [mdx(), sitemap()],
   image: {
-    service: { entrypoint: "./src/plugins/image-service.mjs" },
+    service: {
+      entrypoint: "./src/plugins/image-service.mjs",
+      config: {
+        avif: { quality: 80, effort: 6 },
+      },
+    },
   },
   markdown: {
     processor: unified({

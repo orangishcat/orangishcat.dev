@@ -16,7 +16,7 @@ export const isRecent = (date: Date) => {
 
 export const coloredDate = (date: Date) => {
   const recent = isRecent(date);
-  return `<span class="${recent ? "text-orange-200" : ""}">${recent ? '<span class="font-bold">New!</span> ' : ""}${strftime("%B %d, %Y", date)}</span>`;
+  return `<span class="${recent ? "text-orange-200" : ""}">${recent ? '<span class="font-bold">New!</span> ' : ""}${strftime("%B %-d, %Y", date)}</span>`;
 };
 
 export const projects = [
@@ -66,6 +66,12 @@ export const projects = [
 ];
 
 export const blogs = [
+  {
+    slug: "neocities-button",
+    title: "Making a Neocities button",
+    description: "Enough procrastination, let's do some art.",
+    datePublished: date(2026, 12, 4),
+  },
   {
     slug: "foam",
     title: "foam: native alternate Schoology client",
