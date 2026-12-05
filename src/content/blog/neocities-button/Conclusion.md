@@ -6,4 +6,4 @@ The cat was also drawn at an angle, rather than facing flat horizontally, which 
 
 It was overall pretty worth it. I think.
 
-Oh yeah, I've backed up the Krita save file for the final version of the button [here](/button_022.kra). I lost all my Krita save files last time I switched computers before I forgot to back them up, but that hopefully won't happen anymore as I'll store some of these files on my site.
+Oh yeah, I've backed up the Krita save file for the final version of the button [here](/button_022.kra). I lost all my Krita save files last time I switched computers because I forgot to back them up, so this time I'm gonna store some of these files on my site.
