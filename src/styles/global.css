@@ -4,10 +4,10 @@
 @theme {
   --color-primary: oklch(0.7779 0.1381 77);
   --color-accent: oklch(0.8219 0.1696 294.88);
-  --color-background: oklch(0.2 0.0115 91.74);
-  --color-background-dark: #07070f;
-  --color-background-light: oklch(0.2805 0.0115 91.74);
-  --color-background-lighter: oklch(0.3481 0.0115 91.74);
+  --color-background: oklch(0.2 0.0115 283.64);
+  --color-background-dark: oklch(0.1334 0.0183 283.64);
+  --color-background-light: oklch(0.2805 0.02 91.64);
+  --color-background-lighter: oklch(0.3481 0.02 91.64);
 }
 
 body {
@@ -63,7 +63,7 @@ ac {
 }
 
 a {
-  @apply hover:brightness-75 active:brightness-50 hover:underline hover:decoration-double!;
+  @apply hover:brightness-75 active:brightness-50 hover:underline hover:text-primary;
 }
 
 .content-area a {
