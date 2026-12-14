@@ -1,6 +1,7 @@
 ---
 import Img from "../components/Img.astro";
 import plantImage from "../assets/plant.avif";
+import maxwellImage from "../assets/maxwell.gif";
 import githubImage from "../assets/socials icons/github.avif";
 import redditImage from "../assets/socials icons/reddit.avif";
 import neocitiesImage from "../assets/socials icons/neocities.avif";
@@ -288,7 +289,8 @@ import Checkmark from "../components/Checkmark.astro";
       <!-- Third column -->
       <div class="text-center relative">
         <Links />
-        <div class="py-8"></div>
+        <div class="py-6"></div>
+        <Img src={maxwellImage} class="mx-auto -mb-4" />
         <div class="border-gray-600 border pt-2 bg-background/80">
           <h2>Blog</h2>
           <div class="[&>a>div]:border-t [&>a>div]:border-gray-600 text-left">
