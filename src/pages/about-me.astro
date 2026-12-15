@@ -2,54 +2,233 @@
 import Layout from "../layouts/Layout.astro";
 import Banner from "../components/Banner.astro";
 import Links from "../components/Links.astro";
+import Img from "../components/Img.astro";
+import A from "../components/Anchor.astro";
+
+import minecraftImage from "../assets/game icons/minecraft.avif";
+import osuImage from "../assets/game icons/osu.avif";
+import geometryDashImage from "../assets/game icons/geometry dash.avif";
+import ttcImage from "../assets/game icons/ttc.avif";
+import deltaruneImage from "../assets/game icons/deltarune.avif";
+import undertaleImage from "../assets/game icons/undertale.avif";
+import estellaImage from "../assets/game icons/estella.avif";
+import undertaleYellowImage from "../assets/game icons/undertale yellow.avif";
+import celesteImage from "../assets/game icons/celeste.avif";
+import oneshotImage from "../assets/game icons/oneshot.avif";
+import omoriImage from "../assets/game icons/omori.avif";
+import rainWorldImage from "../assets/game icons/rain world.avif";
+import hollowKnightImage from "../assets/game icons/hollow knight.avif";
+import silksongImage from "../assets/game icons/silksong.avif";
+import unbeatableImage from "../assets/game icons/unbeatable.avif";
 ---
 
 <Layout title="About me">
-  <div class="w-full h-full max-w-4xl mx-auto">
+  <div class="w-full h-full max-w-5xl mx-auto">
     <Banner />
-    <div
-      class="grid grid-cols-[3.5fr_1fr] content-stretch justify-items-stretch gap-4 rounded-2xl mb-12"
-    >
+    <div class="grid grid-cols-[3.5fr_1fr] gap-4 rounded-2xl mb-12">
       <!-- First column -->
-      <div class="border border-gray-600 bg-background/80 p-4">
-        <h1>Hi, I'm orangishcat!</h1>
-        <p>I'm a programmer who does programming things.</p>
+      <div
+        class="*:border *:border-gray-600 *:bg-background/80 *:p-4 [&_ul]:mt-1 [&_ul]:mb-2 space-y-6 content-area"
+      >
+        <div>
+          <h2>Programming skillset</h2>
+          <p>
+            I have learned a variety of programming languages, such as:
+            <ul>
+              <li>
+                <ac>Java</ac> and <ac>Kotlin</ac> for <ac>Minecraft modding</ac>
+              </li>
+              <li>
+                <ac>Rust</ac> for applications that run fast
+                <ul>
+                  <li>
+                    <A href="https://slint.dev/">Slint</A> for native desktop apps
+                  </li>
+                  <li>
+                    <A href="https://ratatui.rs/">Ratatui</A> for terminal applications
+                  </li>
+                </ul>
+              </li>
+              <li>
+                <ac>Python</ac> for robotics and data science.
+              </li>
+              <li>
+                <ac>HTML/CSS/JS</ac> and <ac>TypeScript</ac> for <ac>Webdev</ac>
+                <ul>
+                  <li>
+                    <A href="https://astro.build/">Astro</A> is the best web framework
+                  </li>
+                  <li>
+                    <A href="https://svelte.dev/">Svelte</A> is pretty cool
+                  </li>
+                  <li>
+                    <A href="https://react.dev/">React</A> (sucks)
+                  </li>
+                </ul>
+              </li>
+            </ul>
+          </p>
+          <p>
+            I have worked with <ac>C++</ac> for robotics before, but I usually don't
+            learn low-level languages though as manual memory management is a pain.
+          </p>
+        </div>
+        <div>
+          <h2>Hobbies</h2>
+          <ul>
+            <li><ac>Programming</ac>!</li>
+            <li>
+              <ac>Running</ac>. It's good exercise that I can do fully by
+              myself, and I can explore the outdoors!
+            </li>
+            <li>
+              <ac>Hiking</ac>. I like nature and the outdoors, and exploring it.
+            </li>
+            <li>
+              <ac>Piano</ac>. I used to take classes but then got bored. I now
+              practice occasionally by myself.
+            </li>
+            <li>
+              <ac>Video games</ac>!
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h2>Want to learn</h2>
+          <p>
+            Haven't done much hardware outside of robotics, and I try out art
+            for fun sometimes, like for making this website! I hope to improve
+            at both someday :)
+          </p>
+          <p>
+            And I might want to try composing music? I'm not very good at it
+            though...
+          </p>
+        </div>
+        <div>
+          <h2>Games</h2>
+          <p>
+            I like:
+            <ul>
+              <li>
+                Indie games, especially those with good music and storylines!
+              </li>
+              <li>Rhythm games!</li>
+              <li>
+                And Minecraft, it's the game I grew up on and you can do just
+                about anything in it :D
+              </li>
+            </ul>
+          </p>
+          <div
+            class="space-y-6
+              [&>div>div]:grid [&>div>div]:grid-cols-6 [&>div>div]:content-stretch
+              [&>div>div]:gap-3"
+          >
+            <div>
+              <h3>Games I like</h3>
+              <div>
+                <A href="https://www.minecraft.net/en-us">
+                  <Img src={minecraftImage} />
+                </A>
+                <A href="https://osu.ppy.sh/">
+                  <Img src={osuImage} />
+                </A>
+                <A href="https://www.celestegame.com/">
+                  <Img src={celesteImage} />
+                </A>
+              </div>
+            </div>
+            <div>
+              <h3>Games I play occasionally</h3>
+              <div>
+                <A href="https://deltarune.com/">
+                  <Img src={deltaruneImage} />
+                </A>
+                <A href="https://undertale.com/">
+                  <Img src={undertaleImage} />
+                </A>
+                <A href="https://estella.studio/">
+                  <Img src={estellaImage} />
+                </A>
+                <A href="https://undertaleyellow.com/">
+                  <Img src={undertaleYellowImage} />
+                </A>
+                <A href="https://geometrydash.com/">
+                  <Img src={geometryDashImage} />
+                </A>
+                <A
+                  href="https://store.steampowered.com/app/1660910/Tanks_The_Crusades/"
+                >
+                  <Img src={ttcImage} />
+                </A>
+              </div>
+            </div>
+            <div>
+              <h3>Games I want to try</h3>
+              <div>
+                <A href="http://oneshot-game.com/">
+                  <Img src={oneshotImage} />
+                </A>
+                <A href="https://www.omori-game.com/">
+                  <Img src={omoriImage} />
+                </A>
+                <A href="https://rainworldgame.com/">
+                  <Img src={rainWorldImage} />
+                </A>
+                <A href="https://hollowknight.com/">
+                  <Img src={hollowKnightImage} />
+                </A>
+                <A href="https://hollowknightsilksong.com/">
+                  <Img src={silksongImage} />
+                </A>
+                <A href="https://www.unbeatablegame.com/">
+                  <Img src={unbeatableImage} />
+                </A>
+              </div>
+              <p>Lots of cool games out there!</p>
+            </div>
+          </div>
+        </div>
 
-        <h3>Thoughts on California</h3>
-        <p>
-          It's pretty good! The weather is really nice here. It never rains in
-          the summer, rarely in spring and fall, and only occasionally in
-          winter!
-        </p>
-        <p>
-          And of course, it never snows, not here at least. The closest I've
-          ever seen it to snowing is a layer of frost or so on the rooftops.
-        </p>
-        <p>
-          Since California is on a fault line, it does have a few earthquakes
-          every year or so. But these earthquakes were like magnitude 3 anyway,
-          so they're not that big of a deal.
-        </p>
-        <p>
-          Stuff is expensive here though. Like over $5 per gallon of gas,
-          minimum, and I assume the price of other stuff is higher as well.
-        </p>
+        <div>
+          <h1>Extras</h1>
+          <h3>Thoughts on California</h3>
+          <p>
+            It's pretty good! The weather is really nice here. It never rains in
+            the summer, rarely in spring and fall, and only occasionally in
+            winter!
+          </p>
+          <p>
+            And of course, it never snows, not here at least. The closest I've
+            ever seen it to snowing is a layer of frost or so on the rooftops.
+          </p>
+          <p>
+            Since California is on a fault line, it does have a few earthquakes
+            every year or so. But these earthquakes were like magnitude 3
+            anyway, so they're not that big of a deal.
+          </p>
+          <p>
+            Stuff is expensive here though. Like over $5 per gallon of gas,
+            minimum, and I assume the price of other stuff is higher as well.
+          </p>
 
-        <h3>I don't have any pets</h3>
-        <p>
-          I like cats, though! Some of my relatives have cats. Cats are much
-          easier to take care of, than say, dogs, but it's still probably a lot
-          of work. For now though, I'm totally content with bothering other
-          people's pets rather than getting my own.
-        </p>
+          <h3>I don't have any pets</h3>
+          <p>
+            I like cats, though! Some of my relatives have cats. Cats are much
+            easier to take care of, than say, dogs, but it's still probably a
+            lot of work. For now though, I'm totally content with bothering
+            other people's pets rather than getting my own.
+          </p>
 
-        <h3>I'm just a software guy</h3>
-        <p>
-          As in, I've never really done hardware before. Bringing electronics
-          into the real world sounds very amazing to me, and I hope to do so in
-          a way that isn't just robotics (as in, I want to actually create
-          something custom that can solve a problem in my life).
-        </p>
+          <h3>I'm just a software guy</h3>
+          <p>
+            As in, I've never really done hardware before. Bringing electronics
+            into the real world sounds very amazing to me, and I hope to do so
+            in a way that isn't just robotics (as in, I want to actually create
+            something custom that can solve a problem in my life).
+          </p>
+        </div>
       </div>
       <div>
         <!-- Second column -->

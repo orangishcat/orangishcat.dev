@@ -1,5 +1,7 @@
 ---
 import Img from "../components/Img.astro";
+import A from "../components/Anchor.astro";
+
 import plantImage from "../assets/plant.avif";
 import maxwellImage from "../assets/maxwell.gif";
 import githubImage from "../assets/socials icons/github.avif";
@@ -7,25 +9,9 @@ import redditImage from "../assets/socials icons/reddit.avif";
 import neocitiesImage from "../assets/socials icons/neocities.avif";
 import clockImage from "../assets/clock.apng";
 import bookImage from "../assets/book.apng";
-import minecraftImage from "../assets/game icons/minecraft.avif";
-import osuImage from "../assets/game icons/osu.avif";
-import geometryDashImage from "../assets/game icons/geometry dash.avif";
-import ttcImage from "../assets/game icons/ttc.avif";
-import deltaruneImage from "../assets/game icons/deltarune.avif";
-import undertaleImage from "../assets/game icons/undertale.avif";
-import estellaImage from "../assets/game icons/estella.avif";
-import undertaleYellowImage from "../assets/game icons/undertale yellow.avif";
-import celesteImage from "../assets/game icons/celeste.avif";
-import oneshotImage from "../assets/game icons/oneshot.avif";
-import omoriImage from "../assets/game icons/omori.avif";
-import rainWorldImage from "../assets/game icons/rain world.avif";
-import hollowKnightImage from "../assets/game icons/hollow knight.avif";
-import silksongImage from "../assets/game icons/silksong.avif";
-import unbeatableImage from "../assets/game icons/unbeatable.avif";
 import computerImage from "../assets/computer.avif";
 import gameplay from "../assets/gameplay.webm?url";
 import Layout from "../layouts/Layout.astro";
-import A from "../components/Anchor.astro";
 import Banner from "../components/Banner.astro";
 import Links from "../components/Links.astro";
 import { projects, blogs, coloredDate } from "../data.ts";
@@ -109,18 +95,29 @@ import Checkmark from "../components/Checkmark.astro";
 
       <!-- Second column -->
       <div
-        class="*:border-gray-600 *:border *:space-y-6 *:p-4 *:bg-background/80 space-y-6 content-area"
+        class="*:border-gray-600 *:border *:p-4 *:bg-background/80 space-y-6 content-area"
       >
         <div>
           <h2>About me</h2>
           <p>
-            <span class="text-lg">Hi hi!</span><br />
-            I'm a <ac>high school programmer</ac> who occasionally codes random stuff!
-            <br />
+            <span class="text-lg">Hi hi!</span>
           </p>
           <p>
-            I post my projects, blog posts, and devlogs on this website. This
-            site is just my little corner of the internet :D
+            I'm a <ac>high school programmer</ac> who occasionally codes random stuff!
+          </p>
+          <p>
+            I mainly specialize in:
+            <ul>
+              <li><ac>Minecraft modding</ac>, I maintain one MC mod</li>
+              <li>
+                <ac>Rust</ac> for fancy things that run fast, like native desktop
+                apps with <A href="https://slint.dev">Slint</A>
+              </li>
+              <li>
+                <ac>Python</ac> for robotics and data science
+              </li>
+              <li><ac>Webdev</ac>, I've made plenty of websites before</li>
+            </ul>
           </p>
           <p>
             I'm definitely not a great artist, but I try out art sometimes just
@@ -132,7 +129,6 @@ import Checkmark from "../components/Checkmark.astro";
               <li>I live in <ac>California, USA</ac>!</li>
               <li>I like cats! (obviously)</li>
               <li>I like the outdoors too!</li>
-              <li>I'm a night owl. My sleep schedule is utterly terrible.</li>
               <li>
                 I don't really have a favorite color, but if you asked me I
                 would probably say <span class="text-primary">orange</span>.
@@ -142,138 +138,6 @@ import Checkmark from "../components/Checkmark.astro";
               </li>
             </ul>
           </p>
-        </div>
-        <div>
-          <h2>Programming skillset</h2>
-          <p>
-            I specialize mostly in <ac>webdev</ac> and <ac>Minecraft modding</ac
-            >, and I know a lot about <ac>Python</ac> and have used it for robotics
-            and data science.
-          </p>
-          <p>
-            I also recently learned Rust and made my <A
-              href="https://github.com/orangishcat/cursed-tetris"
-              >first Rust project</A
-            >!
-          </p>
-          <p>
-            I have worked with <ac>C++</ac> for robotics before, but I usually don't
-            focus much on low-level development though as manual memory management
-            is a pain.
-          </p>
-          <h2>Hobbies</h2>
-          <ul>
-            <li><ac>Programming</ac>!</li>
-            <li>
-              <ac>Running</ac>. It's good exercise that I can do fully by
-              myself, and I can explore the outdoors!
-            </li>
-            <li>
-              <ac>Hiking</ac>. I like nature and the outdoors, and exploring it.
-            </li>
-            <li>
-              <ac>Piano</ac>. I used to take classes but then got bored. I now
-              practice occasionally by myself.
-            </li>
-            <li>
-              <ac>Video games</ac>!
-            </li>
-          </ul>
-          <h2>Want to learn</h2>
-          <p>
-            Haven't done much hardware outside of robotics, and I try out art
-            for fun sometimes, like for making this website! I hope to improve
-            at both someday :)
-          </p>
-          <p>
-            And I might want to try composing music? I'm not very good at it
-            though...
-          </p>
-        </div>
-        <div>
-          <h2>Games</h2>
-          <p>
-            I like:
-            <ul>
-              <li>
-                Indie games, especially those with good music and storylines!
-              </li>
-              <li>Rhythm games!</li>
-              <li>
-                And Minecraft, it's the game I grew up on and you can do just
-                about anything in it :D
-              </li>
-            </ul>
-          </p>
-          <div
-            class="space-y-6
-              [&>div>div]:grid [&>div>div]:grid-cols-5 [&>div>div]:content-stretch
-              [&>div>div]:gap-3"
-          >
-            <div>
-              <h3>Games I like</h3>
-              <div>
-                <A href="https://www.minecraft.net/en-us">
-                  <Img src={minecraftImage} />
-                </A>
-                <A href="https://osu.ppy.sh/">
-                  <Img src={osuImage} />
-                </A>
-                <A href="https://www.celestegame.com/">
-                  <Img src={celesteImage} />
-                </A>
-                <A href="https://geometrydash.com/">
-                  <Img src={geometryDashImage} />
-                </A>
-                <A
-                  href="https://store.steampowered.com/app/1660910/Tanks_The_Crusades/"
-                >
-                  <Img src={ttcImage} />
-                </A>
-              </div>
-            </div>
-            <div>
-              <h3>Games I play occasionally</h3>
-              <div>
-                <A href="https://deltarune.com/">
-                  <Img src={deltaruneImage} />
-                </A>
-                <A href="https://undertale.com/">
-                  <Img src={undertaleImage} />
-                </A>
-                <A href="https://estella.studio/">
-                  <Img src={estellaImage} />
-                </A>
-                <A href="https://undertaleyellow.com/">
-                  <Img src={undertaleYellowImage} />
-                </A>
-              </div>
-            </div>
-            <div>
-              <h3>Games I want to try</h3>
-              <div>
-                <A href="http://oneshot-game.com/">
-                  <Img src={oneshotImage} />
-                </A>
-                <A href="https://www.omori-game.com/">
-                  <Img src={omoriImage} />
-                </A>
-                <A href="https://rainworldgame.com/">
-                  <Img src={rainWorldImage} />
-                </A>
-                <A href="https://hollowknight.com/">
-                  <Img src={hollowKnightImage} />
-                </A>
-                <A href="https://hollowknightsilksong.com/">
-                  <Img src={silksongImage} />
-                </A>
-                <A href="https://www.unbeatablegame.com/">
-                  <Img src={unbeatableImage} />
-                </A>
-              </div>
-              <p>Lots of cool games out there!</p>
-            </div>
-          </div>
         </div>
 
         <div>
