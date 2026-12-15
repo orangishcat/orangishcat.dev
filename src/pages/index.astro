@@ -238,13 +238,13 @@ import Checkmark from "../components/Checkmark.astro";
   </div>
 </Layout>
 
-<script>
+<script is:inline data-astro-rerun>
   document.querySelectorAll("[data-click-to-copy]").forEach((e) => {
-    const a = e.querySelector("a")!;
-    const checkmark = e.querySelector("[data-checkmark]")!;
+    const a = e.querySelector("a");
+    const checkmark = e.querySelector("[data-checkmark]");
 
     e.classList.add("cursor-pointer", "relative", "w-[88px]");
-    e.querySelector("div")!.classList.add("pointer-events-none");
+    e.querySelector("div").classList.add("pointer-events-none");
     checkmark.classList.add("h-[31px]", "w-[31px]");
 
     e.addEventListener("click", () => {

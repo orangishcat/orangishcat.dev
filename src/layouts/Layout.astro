@@ -9,6 +9,24 @@ const { title } = Astro.props;
   <head>
     <MetaHead />
     <title>{(title ? `${title} | ` : "") + "orangishcat's happy place"}</title>
+    <script src="/src/oneko.js"></script>
+    <script is:inline data-astro-rerun>
+      window.SnowflakeConfig = {
+        size: 0.5,
+        speed: 0.65,
+        opacity: 0.3,
+        density: 0.5,
+        quality: 1.0,
+        index: 9,
+        style: {
+          "z-index": "-10",
+        },
+      };
+    </script>
+    <script
+      src="https://cdn.jsdelivr.net/gh/nextapps-de/snowflake@master/snowflake.min.js"
+      is:inline
+      data-astro-rerun></script>
   </head>
   <body>
     <main
