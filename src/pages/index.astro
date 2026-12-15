@@ -2,6 +2,7 @@
 import Img from "../components/Img.astro";
 import A from "../components/Anchor.astro";
 
+import Portfolio from "../components/Portfolio.mdx";
 import plantImage from "../assets/plant.avif";
 import maxwellImage from "../assets/maxwell.gif";
 import githubImage from "../assets/socials icons/github.avif";
@@ -83,10 +84,9 @@ import Checkmark from "../components/Checkmark.astro";
             }
           </div>
         </div>
-        <br />
         <A
           href="/blog/personal-website"
-          class="absolute bottom-8 hover:scale-130 transition"
+          class="hover:scale-130 transition mt-16"
         >
           <Img src={bookImage} />
         </A>
@@ -104,23 +104,7 @@ import Checkmark from "../components/Checkmark.astro";
           </p>
           <p>
             I'm a <ac>high school programmer</ac> who occasionally codes random stuff!
-          </p>
-          <p>
-            I mainly specialize in:
-            <ul>
-              <li><ac>Minecraft modding</ac>, I maintain one MC mod</li>
-              <li>
-                <ac>Rust</ac> for fancy things that run fast, like native desktop
-                apps with <A href="https://slint.dev">Slint</A>
-              </li>
-              <li>
-                <ac>Python</ac> for robotics and data science
-              </li>
-              <li><ac>Webdev</ac>, I've made plenty of websites before</li>
-            </ul>
-          </p>
-          <p>
-            I'm definitely not a great artist, but I try out art sometimes just
+            I'm also definitely not a great artist, but I try out art sometimes just
             for fun!
           </p>
           <p>
@@ -140,13 +124,20 @@ import Checkmark from "../components/Checkmark.astro";
           </p>
         </div>
 
+        <div
+          class="[&_summary]:text-xl [&_summary]:font-bold [&_summary]:text-accent [&_summary]:cursor-pointer [&_details]:my-6"
+        >
+          <Portfolio />
+        </div>
         <div>
-          <h2>The end</h2>
-          <p>
-            Thank you for making it to the end! Hope you have a nice day <span
-              class="text-red-400">&lt;3</span
-            >
-          </p>
+          <div>
+            <h2>The end</h2>
+            <p>
+              Thank you for making it to the end! Hope you have a nice day <span
+                class="text-red-400">&lt;3</span
+              >
+            </p>
+          </div>
         </div>
       </div>
 
@@ -220,7 +211,7 @@ import Checkmark from "../components/Checkmark.astro";
             </div>
           </div>
         </div>
-        <div class="absolute bottom-20 right-0 w-full">
+        <div class="mt-24 right-0 w-full">
           <div class="w-full relative">
             <Img src={computerImage} class="w-full" />
             <video
