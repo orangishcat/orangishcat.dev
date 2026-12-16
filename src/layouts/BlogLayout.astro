@@ -5,6 +5,7 @@ import A from "../components/Anchor.astro";
 import Links from "../components/Links.astro";
 const { title, entries, index, pixelated } = Astro.props;
 import { routeFor } from "../data.js";
+import LoadingBar from "../components/LoadingBar.astro";
 ---
 
 <!doctype html>
@@ -20,6 +21,7 @@ import { routeFor } from "../data.js";
   </head>
 
   <body>
+    <LoadingBar />
     <main class="hidden sm:block mx-auto p-16 place-items-center ml-1">
       <div class="w-full h-full mx-auto max-w-7xl">
         <Banner />

@@ -1,0 +1,50 @@
+<style>
+  #page-progress {
+    position: fixed;
+    inset: 0 0 auto 0;
+    height: 5px;
+    width: 0;
+    background: var(--color-accent);
+    opacity: 0;
+    z-index: 100;
+    pointer-events: none;
+    transition:
+      width 200ms ease-out,
+      opacity 300ms ease 250ms;
+  }
+  #page-progress.loading {
+    opacity: 75%;
+    transition: width 200ms ease-out;
+  }
+</style>
+<div id="page-progress" transition:persist="page-progress" aria-hidden="true">
+</div>
+
+<script>
+  const bar = document.getElementById("page-progress")!;
+  let timer: number | undefined;
+  let loading = false;
+
+  const tick = () => {
+    const w = parseFloat(bar.style.width) || 0;
+    // approach 90% asymptotically
+    bar.style.width = `${w + (90 - w) * 0.05}%`;
+  };
+
+  document.addEventListener("astro:before-preparation", () => {
+    loading = true;
+    clearInterval(timer);
+    bar.classList.add("loading");
+    bar.style.width = "10%";
+    timer = window.setInterval(tick, 200);
+  });
+
+  document.addEventListener("astro:page-load", () => {
+    if (!loading) return; // skip initial load
+    loading = false;
+    clearInterval(timer);
+    bar.style.width = "100%";
+    bar.classList.remove("loading");
+    window.setTimeout(() => (bar.style.width = "0"), 500);
+  });
+</script>

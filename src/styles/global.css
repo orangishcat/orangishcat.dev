@@ -9,7 +9,6 @@
   --color-background-light: oklch(0.2805 0.02 91.64);
   --color-background-lighter: oklch(0.3481 0.02 91.64);
 }
-
 body {
   @apply text-base text-white bg-background-dark min-h-screen w-full m-0;
   image-rendering: pixelated;
