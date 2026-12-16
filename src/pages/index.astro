@@ -20,10 +20,10 @@ import Checkmark from "../components/Checkmark.astro";
 ---
 
 <Layout>
-  <div class="w-full h-full max-w-6xl mx-auto">
+  <div class="w-full h-full max-w-7xl mx-auto">
     <Banner />
     <div
-      class="grid grid-cols-[1fr_3fr_1fr] content-stretch justify-items-stretch gap-6 rounded-2xl mb-12"
+      class="grid grid-cols-[1fr_3.5fr_1fr] content-stretch justify-items-stretch gap-6 rounded-2xl mb-12"
     >
       <!-- First column -->
       <div class="flex flex-col [&>div]:py-2 text-center relative">
@@ -125,7 +125,8 @@ import Checkmark from "../components/Checkmark.astro";
         </div>
 
         <div
-          class="[&_summary]:text-xl [&_summary]:font-bold [&_summary]:text-accent [&_summary]:cursor-pointer [&_details]:my-6"
+          class="[&>details>summary]:text-xl [&>details>summary]:font-bold [&>details>summary]:text-accent [&>details>summary]:mb-2
+          [&_summary]:cursor-pointer [&>hr]:my-4 [&>hr]:text-gray-500 [&>details>details>summary]:ml-4 [&>details>summary>details>summary]:text-lg"
         >
           <Portfolio />
         </div>
