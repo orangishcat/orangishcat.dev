@@ -36,17 +36,17 @@ export const projects = [
     datePublished: date(2026, 11, 11),
   },
   {
-    title: "orangishcat's happy place",
-    description: "(Personal website, the one you're looking at right now)",
-    url: "/",
-    datePublished: date(2026, 7, 14),
-  },
-  {
     title: "cursed-tetris",
     description:
       "Tetris with powerups, fully in your terminal. My first ever Rust project! I quite enjoyed learning Rust.",
     url: "https://github.com/orangishcat/cursed-tetris",
     datePublished: date(2026, 8, 31),
+  },
+  {
+    title: "orangishcat's happy place",
+    description: "(Personal website, the one you're looking at right now)",
+    url: "/",
+    datePublished: date(2026, 7, 14),
   },
   {
     title: "Page Proxy",
