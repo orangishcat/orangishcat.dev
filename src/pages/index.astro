@@ -11,7 +11,7 @@ import neocitiesImage from "../assets/socials icons/neocities.avif";
 import clockImage from "../assets/clock.apng";
 import bookImage from "../assets/book.apng";
 import computerImage from "../assets/computer.avif";
-import gameplay from "../assets/gameplay.webm?url";
+import gameplay from "../assets/gameplay.mp4?url";
 import Layout from "../layouts/Layout.astro";
 import Banner from "../components/Banner.astro";
 import Links from "../components/Links.astro";
@@ -27,7 +27,9 @@ import Checkmark from "../components/Checkmark.astro";
     >
       <!-- First column -->
       <div class="flex flex-col [&>div]:py-2 text-center relative">
-        <Img src={plantImage} class="-mb-1.5 z-10 w-full" />
+        <A href="https://www.britannica.com/plant/dumb-cane" class="z-10">
+          <Img src={plantImage} class="-mb-1.5 w-full" />
+        </A>
         <div class="flex flex-col border border-gray-600 bg-background/80">
           <h2 class="border-b border-gray-600">Socials</h2>
           <div
@@ -54,7 +56,12 @@ import Checkmark from "../components/Checkmark.astro";
           </div>
         </div>
         <div class="my-8"></div>
-        <Img src={clockImage} class="w-1/2 mx-auto -mb-0.5 z-10" />
+        <A
+          href="https://osu.ppy.sh/community/forums/topics/2236326?n=1"
+          class="z-10"
+        >
+          <Img src={clockImage} class="w-1/2 mx-auto -mb-0.5" />
+        </A>
         <div class="border border-gray-600 bg-background/80 p-0!">
           <h2 class="mt-2">Projects</h2>
           <div class="text-left [&>a>div]:border-t [&>a>div]:border-gray-600">
@@ -145,9 +152,11 @@ import Checkmark from "../components/Checkmark.astro";
 
       <!-- Third column -->
       <div class="text-center relative">
-        <Links />
+        <Links asVideoLink="true" />
         <div class="py-6"></div>
-        <Img src={maxwellImage} class="mx-auto -mb-4" />
+        <A href="https://www.youtube.com/watch?v=ycHVUvvOwzY">
+          <Img src={maxwellImage} class="mx-auto -mb-4" />
+        </A>
         <div class="border-gray-600 border pt-2 bg-background/80">
           <h2>Blog</h2>
           <div class="[&>a>div]:border-t [&>a>div]:border-gray-600 text-left">
@@ -214,17 +223,19 @@ import Checkmark from "../components/Checkmark.astro";
           </div>
         </div>
         <div class="mt-24 right-0 w-full">
-          <div class="w-full relative">
-            <Img src={computerImage} class="w-full" />
-            <video
-              autoplay
-              muted
-              playsinline
-              class="absolute top-[22%] left-[25%] w-[58%]"
-            >
-              <source src={gameplay} type="video/webm" /></video
-            >
-          </div>
+          <A href="https://osu.ppy.sh/scores/6760297179">
+            <div class="w-full relative h-40">
+              <Img src={computerImage} class="absolute right-[20%] w-[66%]" />
+              <video
+                autoplay
+                muted
+                playsinline
+                class="absolute top-[2%] left-[21.5%] w-[57%]"
+              >
+                <source src={gameplay} type="video/webm" /></video
+              >
+            </div>
+          </A>
         </div>
       </div>
     </div>

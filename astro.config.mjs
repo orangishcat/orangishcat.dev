@@ -7,6 +7,19 @@ import remarkObsidianImages, {
 import tailwindcss from "@tailwindcss/vite";
 import mdx from "@astrojs/mdx";
 import sitemap from "@astrojs/sitemap";
+import { execSync } from "node:child_process";
+
+// @ts-ignore
+const git = (args) => {
+  try {
+    return execSync(`git ${args}`, { encoding: "utf8" }).trim();
+  } catch {
+    return "";
+  }
+};
+
+const commitMessage =
+  git("log -1 --pretty=%s") || process.env.COMMIT_MESSAGE || "dev";
 
 // https://astro.build/config
 export default defineConfig({
@@ -28,5 +41,9 @@ export default defineConfig({
   },
   vite: {
     plugins: [tailwindcss()],
+    define: {
+      __COMMIT_MESSAGE__: JSON.stringify(commitMessage),
+      __COMMIT_SHA__: JSON.stringify(git("rev-parse --short HEAD")),
+    },
   },
 });
