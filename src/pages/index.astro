@@ -237,23 +237,29 @@ import Checkmark from "../components/Checkmark.astro";
             </div>
           </A>
         </div>
-        <div
-          class="absolute -bottom-5 -right-15 -rotate-15 p-2 bg-yellow-200 border border-gray-600 *:text-black!"
-          style="background-size: 40px 28px;
-            background-image:
-              linear-gradient(to bottom, gray 1px, transparent 1px);"
-        >
-          <b>Website chores</b>
-          <ul class="text-left list-none">
-            <li class="line-through">Neocities button</li>
-            <li>Neighbors button marquee</li>
-            <li>Tag projects and blog</li>
-            <li>"Ground" drawing for footer</li>
-            <li>???</li>
-          </ul>
-        </div>
       </div>
     </div>
+  </div>
+  <div
+    class="absolute -bottom-5 -right-45 -rotate-15 w-80 p-2 bg-yellow-200 border border-gray-600 *:text-black! transform-all duration-500 cursor-pointer"
+    id="sticky-note"
+  >
+    <div class="text-center mb-2">
+      <b>Website chores</b>
+    </div>
+    <ul
+      class="list-none ml-0! pl-4"
+      style="background-size: 5px 26px;
+      background-image:
+        linear-gradient(to bottom, gray 1px, transparent 1px);"
+    >
+      <li class="line-through">Neocities button</li>
+      <li>Neighbors button marquee</li>
+      <li>Tag projects and blog</li>
+      <li>"Ground" drawing for footer</li>
+      <li>Video viewing page (to put captions + additional context etc)</li>
+      <li>???</li>
+    </ul>
   </div>
 </Layout>
 
@@ -280,4 +286,14 @@ import Checkmark from "../components/Checkmark.astro";
         });
     });
   });
+  const note = document.querySelector("#sticky-note");
+  note.addEventListener("click", () => {
+    note.classList.toggle("centered");
+  });
 </script>
+<style>
+  #sticky-note.centered {
+    @apply rotate-0 scale-150;
+    transform: translate(-20rem, -10rem);
+  }
+</style>
